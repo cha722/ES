@@ -5,7 +5,7 @@ Tournoi interclasses, interface française. Deux terrains indépendants (filles 
 ## Installation
 
 1. Dans Firebase Authentication, vérifier que le fournisseur E-mail/Mot de passe est activé et que le compte admin@cpf.edu.lb existe. Copier son UID (identifiant utilisateur, jamais son mot de passe).
-2. Dans Realtime Database > Règles, copier firebase-rules.json, remplacer REMPLACER_PAR_UID_DU_JURY par cet UID puis publier. Ne pas utiliser le mode test. Le chemin basketball est lisible publiquement : ne jamais y enregistrer de données personnelles.
+2. Dans Realtime Database > Règles, copier firebase-rules.json puis publier. L'UID confirmé du jury est déjà configuré dans ce fichier ; vérifier qu'il correspond au compte dans Authentication. Ne pas utiliser le mode test. Le chemin basketball est lisible publiquement : ne jamais y enregistrer de données personnelles.
 3. Dans GitHub > Settings > Pages, choisir Deploy from a branch, main, / (root), puis Save.
 4. Ouvrir l'adresse affichée par Pages. Dans Firebase Authentication > Settings > Authorized domains, ajouter cha722.github.io si nécessaire.
 5. Sur le site, cliquer sur Espace jury, saisir le mot de passe puis Initialiser le tournoi.
