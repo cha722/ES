@@ -4,17 +4,7 @@
     ".write": false,
     "basketball": {
       ".read": true,
-      ".write": "auth != null && auth.uid === 'REMPLACER_PAR_UID_DU_JURY' && auth.token.email === 'admin@cpf.edu.lb' && auth.token.firebase.sign_in_provider === 'password'",
-      ".validate": "newData.hasChildren(['duration', 'counts', 'courts', 'podium', 'event'])",
-      "duration": {
-        ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 60"
-      },
-      "event": {
-        ".validate": "newData.isNumber() && newData.val() >= 0"
-      },
-      "podium": {
-        ".validate": "newData.val() === 'none' || newData.val() === 'f' || newData.val() === 'g' || newData.val() === 'all'"
-      }
+      ".write": "auth != null && auth.uid === 'e3qTxjViRLTyNXv4b9pUjQQJax73'"
     }
   }
 }
